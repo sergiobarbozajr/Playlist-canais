@@ -1,11 +1,41 @@
 {
- "atualizado": "2026-11-16",
+ "atualizado": "2026-11-23",
  "titulos": [
   {
-   "t": "Jack and the Beanstalk (1952)",
-   "u": "https://archive.org/download/jack_and_the_beanstalk_ipod/jackandthebeanstalk.mp4",
-   "d": "2026-11-16",
+   "t": "Daniel Boone (1936)",
+   "u": "https://archive.org/download/DanielBoone1936/DanielBoone1936.mp4",
+   "d": "2026-11-23",
    "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "Jack and the Beanstalk (1952)",
+   "u": "https://archive.org/download/cco_jackandthebeanstalk/ccoPublicDomainJack_and_the_Beanstalk.mp4",
+   "d": "2026-11-23",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "Pot o' Gold (1941)",
+   "u": "https://archive.org/download/pot_o_gold/pot_o_gold.mp4",
+   "d": "2026-11-23",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "Filha do advogado - A (Jota Soares - 1926)",
+   "u": "https://archive.org/download/FilhaDoAdvogadoA/Filha%20do%20advogado%2C%20A.mp4",
+   "d": "2026-11-23",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Terra é sempre terra (Filme -1951)",
+   "u": "https://archive.org/download/terra-e-sempre-terra-1951/Terra%20%C3%A9%20sempre%20terra%20-%201951.ia.mp4",
+   "d": "2026-11-23",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Um caçula do barulho (Riccardo Freda - 1949)",
+   "u": "https://archive.org/download/UmCaulaDoBarulhoRiccardoFreda1949/Um%20ca%C3%A7ula%20do%20barulho%20%28Riccardo%20Freda%2C%201949%29.mp4",
+   "d": "2026-11-23",
+   "lista": "portugues.m3u8"
   },
   {
    "t": "Big Buck Bunny (2008)",
