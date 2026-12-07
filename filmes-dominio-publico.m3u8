@@ -33,6 +33,8 @@ https://archive.org/download/abraham_lincoln/abraham_lincoln.mp4
 https://archive.org/download/aces_and_eights/aces_and_eights.mp4
 #EXTINF:-1 tvg-id="ia-DonQuixote" tvg-name="Adventures of Don Quixote (1933)" tvg-logo="https://archive.org/services/img/DonQuixote" group-title="Domínio Público · Ação e aventura",Adventures of Don Quixote (1933)
 https://archive.org/download/DonQuixote/DonQuixote.mp4
+#EXTINF:-1 tvg-id="ia-affairs_of_cappy_ricks_ipod" tvg-name="Affairs of Cappy Ricks (1937)" tvg-logo="https://archive.org/services/img/affairs_of_cappy_ricks_ipod" group-title="Domínio Público · Comédia",Affairs of Cappy Ricks (1937)
+https://archive.org/download/affairs_of_cappy_ricks_ipod/affairs_of_cappy_ricks.mp4
 #EXTINF:-1 tvg-id="ia-AfricaScreams" tvg-name="Africa Screams (1949)" tvg-logo="https://archive.org/services/img/AfricaScreams" group-title="Domínio Público · Comédia",Africa Screams (1949)
 https://archive.org/download/AfricaScreams/Africa_Screams.mp4
 #EXTINF:-1 tvg-id="ia-africa_speaks" tvg-name="Africa Speaks (1930)" tvg-logo="https://archive.org/services/img/africa_speaks" group-title="Domínio Público · Ação e aventura",Africa Speaks (1930)
@@ -55,10 +57,14 @@ https://archive.org/download/american_empire/american_empire.mp4
 https://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4
 #EXTINF:-1 tvg-id="ia-angel_on_my_shoulder" tvg-name="Angel on My Shoulder (1946)" tvg-logo="https://archive.org/services/img/angel_on_my_shoulder" group-title="Domínio Público · Comédia",Angel on My Shoulder (1946)
 https://archive.org/download/angel_on_my_shoulder/angel_on_my_shoulder.mp4
+#EXTINF:-1 tvg-id="ia-Apache_Blood" tvg-name="Apache Blood (1975)" tvg-logo="https://archive.org/services/img/Apache_Blood" group-title="Domínio Público · Faroeste",Apache Blood (1975)
+https://archive.org/download/Apache_Blood/Apache_Blood.mp4
 #EXTINF:-1 tvg-id="ia-ArchOfTriumph" tvg-name="Arch of Triumph (1985)" tvg-logo="https://archive.org/services/img/ArchOfTriumph" group-title="Domínio Público · Drama e romance",Arch of Triumph (1985)
 https://archive.org/download/ArchOfTriumph/ArchOfTriumphPresentedByMoviePowder.mp4
 #EXTINF:-1 tvg-id="ia-ArizonaDays" tvg-name="Arizona Days (1928)" tvg-logo="https://archive.org/services/img/ArizonaDays" group-title="Domínio Público · Faroeste",Arizona Days (1928)
 https://archive.org/download/ArizonaDays/arizonadays_512kb.mp4
+#EXTINF:-1 tvg-id="ia-arizona_kid" tvg-name="Arizona Kid - The (1939)" tvg-logo="https://archive.org/services/img/arizona_kid" group-title="Domínio Público · Faroeste",Arizona Kid - The (1939)
+https://archive.org/download/arizona_kid/arizona_kid.mp4
 #EXTINF:-1 tvg-id="ia-arizona_stage_coach" tvg-name="Arizona Stage Coach (1942)" tvg-logo="https://archive.org/services/img/arizona_stage_coach" group-title="Domínio Público · Faroeste",Arizona Stage Coach (1942)
 https://archive.org/download/arizona_stage_coach/arizona_stage_coach.mp4
 #EXTINF:-1 tvg-id="ia-SirArthurConanDoyleSpeaks_272" tvg-name="Arthur Conan Doyle (1927)" tvg-logo="https://archive.org/services/img/SirArthurConanDoyleSpeaks_272" group-title="Domínio Público · Clássicos",Arthur Conan Doyle (1927)
@@ -229,12 +235,12 @@ https://archive.org/download/ChelovekskinoapparatomManWithAMovieCamera/Chelovek_
 https://archive.org/download/ChildBride/Child_Bride.mp4
 #EXTINF:-1 tvg-id="ia-chinatown_after_dark" tvg-name="Chinatown After Dark (1931)" tvg-logo="https://archive.org/services/img/chinatown_after_dark" group-title="Domínio Público · Suspense e policial",Chinatown After Dark (1931)
 https://archive.org/download/chinatown_after_dark/chinatown_after_dark.mp4
-#EXTINF:-1 tvg-id="ia-city_of_missing_girls" tvg-name="City of Missing Girls (1941)" tvg-logo="https://archive.org/services/img/city_of_missing_girls" group-title="Domínio Público · Clássicos",City of Missing Girls (1941)
-https://archive.org/download/city_of_missing_girls/city_of_missing_girls.mp4
 #EXTINF:-1 tvg-id="ia-Horror_Hotel" tvg-name="City of the Dead/Horror Hotel (1960)" tvg-logo="https://archive.org/services/img/Horror_Hotel" group-title="Domínio Público · Terror",City of the Dead/Horror Hotel (1960)
 https://archive.org/download/Horror_Hotel/Horror_Hotel.mp4
 #EXTINF:-1 tvg-id="ia-Cleopatra_1912" tvg-name="Cleopatra (1912)" tvg-logo="https://archive.org/services/img/Cleopatra_1912" group-title="Domínio Público · Cinema mudo",Cleopatra (1912)
 https://archive.org/download/Cleopatra_1912/Cleopatra.mp4
+#EXTINF:-1 tvg-id="ia-club_paradise" tvg-name="Club Paradise (1945)" tvg-logo="https://archive.org/services/img/club_paradise" group-title="Domínio Público · Drama e romance",Club Paradise (1945)
+https://archive.org/download/club_paradise/club_paradise.mp4
 #EXTINF:-1 tvg-id="ia-silent-cockeyed-gems-from-the-memory-of-a-nutty-cameraman" tvg-name="Cockeyed: Gems from the Memory of a Nutty Cameraman (1925)" tvg-logo="https://archive.org/services/img/silent-cockeyed-gems-from-the-memory-of-a-nutty-cameraman" group-title="Domínio Público · Clássicos",Cockeyed: Gems from the Memory of a Nutty Cameraman (1925)
 https://archive.org/download/silent-cockeyed-gems-from-the-memory-of-a-nutty-cameraman/Cockeyed%3A%20Gems%20from%20the%20Memory%20of%20a%20Nutty%20Cameraman.mp4
 #EXTINF:-1 tvg-id="ia-ConcreteCowboys" tvg-name="Concrete Cowboys (1979)" tvg-logo="https://archive.org/services/img/ConcreteCowboys" group-title="Domínio Público · Suspense e policial",Concrete Cowboys (1979)
@@ -271,8 +277,6 @@ https://archive.org/download/dawn_of_the_great_divide/dawn_of_the_great_divide.m
 https://archive.org/download/DeadManDrinking/DeadManDrinking.mp4
 #EXTINF:-1 tvg-id="ia-DeadMenWalk" tvg-name="Dead Men Walk (1943)" tvg-logo="https://archive.org/services/img/DeadMenWalk" group-title="Domínio Público · Terror",Dead Men Walk (1943)
 https://archive.org/download/DeadMenWalk/DeadMenWalk.mp4
-#EXTINF:-1 tvg-id="ia-dead_people_ipod" tvg-name="Dead People (1973)" tvg-logo="https://archive.org/services/img/dead_people_ipod" group-title="Domínio Público · Terror",Dead People (1973)
-https://archive.org/download/dead_people_ipod/dead_people.mp4
 #EXTINF:-1 tvg-id="ia-DeathRage" tvg-name="Death Rage (1976)" tvg-logo="https://archive.org/services/img/DeathRage" group-title="Domínio Público · Suspense e policial",Death Rage (1976)
 https://archive.org/download/DeathRage/DeathRage.mp4
 #EXTINF:-1 tvg-id="ia-Decay2012-TheLhcZombieFilmfullFilm" tvg-name="Decay (2012) - The LHC Zombie Film [full film]" tvg-logo="https://archive.org/services/img/Decay2012-TheLhcZombieFilmfullFilm" group-title="Domínio Público · Terror",Decay (2012) - The LHC Zombie Film [full film]
@@ -285,6 +289,8 @@ https://archive.org/download/Detour/Detour.mp4
 https://archive.org/download/dick_tracy_detctive/dick_tracy_detective.mp4
 #EXTINF:-1 tvg-id="ia-dick_tracys_dilemma" tvg-name="Dick Tracy's Dilemma (1947)" tvg-logo="https://archive.org/services/img/dick_tracys_dilemma" group-title="Domínio Público · Suspense e policial",Dick Tracy's Dilemma (1947)
 https://archive.org/download/dick_tracys_dilemma/dick_tracys_dilemma.mp4
+#EXTINF:-1 tvg-id="ia-dishonored_lady" tvg-name="Dishonored Lady (1947)" tvg-logo="https://archive.org/services/img/dishonored_lady" group-title="Domínio Público · Suspense e policial",Dishonored Lady (1947)
+https://archive.org/download/dishonored_lady/dishonored_lady.mp4
 #EXTINF:-1 tvg-id="ia-disorder_in_the_court" tvg-name="Disorder in the Court (1936)" tvg-logo="https://archive.org/services/img/disorder_in_the_court" group-title="Domínio Público · Comédia",Disorder in the Court (1936)
 https://archive.org/download/disorder_in_the_court/disorder_in_the_court.mp4
 #EXTINF:-1 tvg-id="ia-Dont_Look_in_theBasement" tvg-name="Don't Look in the Basement" tvg-logo="https://archive.org/services/img/Dont_Look_in_theBasement" group-title="Domínio Público · Terror",Don't Look in the Basement
@@ -327,8 +333,6 @@ https://archive.org/download/Fed_Up_Genetic_Engineering/VTS_01_1.mp4
 https://archive.org/download/FightingCaravans1931_368/FightingCaravans1931.mp4
 #EXTINF:-1 tvg-id="ia-FirstSpaceshipOnVenusMPEG" tvg-name="First Spaceship on Venus (1960)" tvg-logo="https://archive.org/services/img/FirstSpaceshipOnVenusMPEG" group-title="Domínio Público · Ficção científica",First Spaceship on Venus (1960)
 https://archive.org/download/FirstSpaceshipOnVenusMPEG/First_Spaceship_On_Venus.mp4
-#EXTINF:-1 tvg-id="ia-five_minutes_to_live" tvg-name="Five Minutes to Live / AKA Door-to-Door Maniac (1961)" tvg-logo="https://archive.org/services/img/five_minutes_to_live" group-title="Domínio Público · Suspense e policial",Five Minutes to Live / AKA Door-to-Door Maniac (1961)
-https://archive.org/download/five_minutes_to_live/Five_Minutes_to_Live.mp4
 #EXTINF:-1 tvg-id="ia-flight_to_nowhere" tvg-name="Flight to Nowhere (1946)" tvg-logo="https://archive.org/services/img/flight_to_nowhere" group-title="Domínio Público · Clássicos",Flight to Nowhere (1946)
 https://archive.org/download/flight_to_nowhere/flight_to_nowhere.mp4
 #EXTINF:-1 tvg-id="ia-Fog_island_1945" tvg-name="Fog Island (1945)" tvg-logo="https://archive.org/services/img/Fog_island_1945" group-title="Domínio Público · Suspense e policial",Fog Island (1945)
@@ -389,6 +393,8 @@ https://archive.org/download/HerculesUnchained/Hercules_Unchained.mp4
 https://archive.org/download/HERE_IS_GERMANY/HERE_IS_GERMANY.mp4
 #EXTINF:-1 tvg-id="ia-HiDiddleDiddle" tvg-name="Hi Diddle Diddle" tvg-logo="https://archive.org/services/img/HiDiddleDiddle" group-title="Domínio Público · Clássicos",Hi Diddle Diddle
 https://archive.org/download/HiDiddleDiddle/HiDiddleDiddle1943.mp4
+#EXTINF:-1 tvg-id="ia-HighRisk" tvg-name="High Risk (1981)" tvg-logo="https://archive.org/services/img/HighRisk" group-title="Domínio Público · Suspense e policial",High Risk (1981)
+https://archive.org/download/HighRisk/High_Risk.mp4
 #EXTINF:-1 tvg-id="ia-his_double_life" tvg-name="His Double Life (1933)" tvg-logo="https://archive.org/services/img/his_double_life" group-title="Domínio Público · Comédia",His Double Life (1933)
 https://archive.org/download/his_double_life/his_double_life.mp4
 #EXTINF:-1 tvg-id="ia-his_girl_friday" tvg-name="His Girl Friday (1940)" tvg-logo="https://archive.org/services/img/his_girl_friday" group-title="Domínio Público · Comédia",His Girl Friday (1940)
@@ -425,8 +431,6 @@ https://archive.org/download/Inner_Sanctum_movie/Inner_Sanctum.mp4
 https://archive.org/download/Intolerance/Intolerance_512kb.mp4
 #EXTINF:-1 tvg-id="ia-InvasionOfTheBeeGirls" tvg-name="Invasion of the Bee girls" tvg-logo="https://archive.org/services/img/InvasionOfTheBeeGirls" group-title="Domínio Público · Terror",Invasion of the Bee girls
 https://archive.org/download/InvasionOfTheBeeGirls/InvasionOfTheBeeGirls.mp4
-#EXTINF:-1 tvg-id="ia-irish_luck_ipod" tvg-name="Irish Luck (1939)" tvg-logo="https://archive.org/services/img/irish_luck_ipod" group-title="Domínio Público · Suspense e policial",Irish Luck (1939)
-https://archive.org/download/irish_luck_ipod/irish_luck.mp4
 #EXTINF:-1 tvg-id="ia-IronAngel" tvg-name="Iron Angel (1964)" tvg-logo="https://archive.org/services/img/IronAngel" group-title="Domínio Público · Guerra",Iron Angel (1964)
 https://archive.org/download/IronAngel/IronAngel.mp4
 #EXTINF:-1 tvg-id="ia-iron_mask_ipod" tvg-name="Iron Mask (1952)" tvg-logo="https://archive.org/services/img/iron_mask_ipod" group-title="Domínio Público · Ação e aventura",Iron Mask (1952)
@@ -481,6 +485,8 @@ https://archive.org/download/lastmanonearth-1964/lastmanonearth-1964.mp4
 https://archive.org/download/last_of_the_mohicans_1920/last_of_the_mohicans_silent.mp4
 #EXTINF:-1 tvg-id="ia-last_time_i_saw_paris" tvg-name="Last Time I Saw Paris - The (1954)" tvg-logo="https://archive.org/services/img/last_time_i_saw_paris" group-title="Domínio Público · Drama e romance",Last Time I Saw Paris - The (1954)
 https://archive.org/download/last_time_i_saw_paris/last_time_i_saw_paris.mp4
+#EXTINF:-1 tvg-id="ia-Law_of_the_Lash_film" tvg-name="Law of the Lash (1947)" tvg-logo="https://archive.org/services/img/Law_of_the_Lash_film" group-title="Domínio Público · Faroeste",Law of the Lash (1947)
+https://archive.org/download/Law_of_the_Lash_film/Law_of_the_Lash_1947.mp4
 #EXTINF:-1 tvg-id="ia-law_of_the_rio_grande" tvg-name="Law of the Rio Grande" tvg-logo="https://archive.org/services/img/law_of_the_rio_grande" group-title="Domínio Público · Clássicos",Law of the Rio Grande
 https://archive.org/download/law_of_the_rio_grande/law_of_the_rio_grande.mp4
 #EXTINF:-1 tvg-id="ia-Levoyagedanslalune" tvg-name="Le voyage dans la lune" tvg-logo="https://archive.org/services/img/Levoyagedanslalune" group-title="Domínio Público · Ficção científica",Le voyage dans la lune
@@ -627,8 +633,8 @@ https://archive.org/download/pot_o_gold/pot_o_gold.mp4
 https://archive.org/download/presidents_mystery/presidents_mystery.mp4
 #EXTINF:-1 tvg-id="ia-PrisonersOfTheLostUniverse1983" tvg-name="Prisoners Of The Lost Universe (1983)" tvg-logo="https://archive.org/services/img/PrisonersOfTheLostUniverse1983" group-title="Domínio Público · Clássicos",Prisoners Of The Lost Universe (1983)
 https://archive.org/download/PrisonersOfTheLostUniverse1983/PrisonersOfTheLostUniverse1983.mp4
-#EXTINF:-1 tvg-id="ia-private_buckaroo" tvg-name="Private Buckaroo (1942)" tvg-logo="https://archive.org/services/img/private_buckaroo" group-title="Domínio Público · Clássicos",Private Buckaroo (1942)
-https://archive.org/download/private_buckaroo/private_buckaroo.mp4
+#EXTINF:-1 tvg-id="ia-private_buckaroo_ipod" tvg-name="Private Buckaroo (1942)" tvg-logo="https://archive.org/services/img/private_buckaroo_ipod" group-title="Domínio Público · Comédia",Private Buckaroo (1942)
+https://archive.org/download/private_buckaroo_ipod/private_buckaroo.mp4
 #EXTINF:-1 tvg-id="ia-private_snuffy_smith" tvg-name="Private Snuffy Smith (1942)" tvg-logo="https://archive.org/services/img/private_snuffy_smith" group-title="Domínio Público · Comédia",Private Snuffy Smith (1942)
 https://archive.org/download/private_snuffy_smith/private_snuffy_smith.mp4
 #EXTINF:-1 tvg-id="ia-publicmovies212" tvg-name="Public Domain Movies" tvg-logo="https://archive.org/services/img/publicmovies212" group-title="Domínio Público · Clássicos",Public Domain Movies
@@ -715,6 +721,8 @@ https://archive.org/download/shock/Shock.mp4
 https://archive.org/download/ShockerInternetDriveIn-Week18aNaschyDoubleFeature/week_18.mp4
 #EXTINF:-1 tvg-id="ia-SilentNightBloodyNight" tvg-name="Silent Night - Bloody Night (1974)" tvg-logo="https://archive.org/services/img/SilentNightBloodyNight" group-title="Domínio Público · Terror",Silent Night - Bloody Night (1974)
 https://archive.org/download/SilentNightBloodyNight/SilentNightBloodyNight.mp4
+#EXTINF:-1 tvg-id="ia-silver_spurs" tvg-name="Silver Spurs (1943)" tvg-logo="https://archive.org/services/img/silver_spurs" group-title="Domínio Público · Clássicos",Silver Spurs (1943)
+https://archive.org/download/silver_spurs/silver_spurs.mp4
 #EXTINF:-1 tvg-id="ia-the_silver_trail" tvg-name="Silver Trail - The (1937)" tvg-logo="https://archive.org/services/img/the_silver_trail" group-title="Domínio Público · Faroeste",Silver Trail - The (1937)
 https://archive.org/download/the_silver_trail/the_silver_trail.mp4
 #EXTINF:-1 tvg-id="ia-sing_a_song_of_six_pants" tvg-name="Sing A Song of Six Pants (1947)" tvg-logo="https://archive.org/services/img/sing_a_song_of_six_pants" group-title="Domínio Público · Comédia",Sing A Song of Six Pants (1947)
@@ -777,6 +785,8 @@ https://archive.org/download/amazing_adventure/amazing_adventuarchive.mp4
 https://archive.org/download/TheAmazingTransparentMan1960/the-amazing-transparent-man.mp4
 #EXTINF:-1 tvg-id="ia-TheArizonaRaiders" tvg-name="The Arizona Raiders (1936)" tvg-logo="https://archive.org/services/img/TheArizonaRaiders" group-title="Domínio Público · Faroeste",The Arizona Raiders (1936)
 https://archive.org/download/TheArizonaRaiders/TheArizonaRaiders.mp4
+#EXTINF:-1 tvg-id="ia-The_Atomic_Man_1955" tvg-name="The Atomic Man (1955)" tvg-logo="https://archive.org/services/img/The_Atomic_Man_1955" group-title="Domínio Público · Ficção científica",The Atomic Man (1955)
+https://archive.org/download/The_Atomic_Man_1955/The_Atomic_Man_1955.mp4
 #EXTINF:-1 tvg-id="ia-the_bashful_bachelor" tvg-name="The Bashful Bachelor (1942)" tvg-logo="https://archive.org/services/img/the_bashful_bachelor" group-title="Domínio Público · Comédia",The Bashful Bachelor (1942)
 https://archive.org/download/the_bashful_bachelor/bashful_bachelor.mp4
 #EXTINF:-1 tvg-id="ia-TheBeachGirlsAndTheMonster" tvg-name="The Beach Girls and the Monster (1965)" tvg-logo="https://archive.org/services/img/TheBeachGirlsAndTheMonster" group-title="Domínio Público · Terror",The Beach Girls and the Monster (1965)
@@ -937,6 +947,8 @@ https://archive.org/download/the_snow_queen_1959_animation/snow_queen_us_version
 https://archive.org/download/Kilimanjaro/The_Snows_of_Kilimanjaro.mp4
 #EXTINF:-1 tvg-id="ia-The_Son_of_Monte_Cristo" tvg-name="The Son of Monte Cristo (1940)" tvg-logo="https://archive.org/services/img/The_Son_of_Monte_Cristo" group-title="Domínio Público · Ação e aventura",The Son of Monte Cristo (1940)
 https://archive.org/download/The_Son_of_Monte_Cristo/The_Son_of_Monte_Cristo.mp4
+#EXTINF:-1 tvg-id="ia-SonofHerculesTheLandofDarkness" tvg-name="The Sons of Hercules: Land of Darkness (1963)" tvg-logo="https://archive.org/services/img/SonofHerculesTheLandofDarkness" group-title="Domínio Público · Clássicos",The Sons of Hercules: Land of Darkness (1963)
+https://archive.org/download/SonofHerculesTheLandofDarkness/SonofHerculesTheLandofDarkness.mp4
 #EXTINF:-1 tvg-id="ia-TheSoutherner" tvg-name="The Southerner (1945)" tvg-logo="https://archive.org/services/img/TheSoutherner" group-title="Domínio Público · Drama e romance",The Southerner (1945)
 https://archive.org/download/TheSoutherner/TheSoutherner.mp4
 #EXTINF:-1 tvg-id="ia-The_Star_Packer" tvg-name="The Star Packer (1934)" tvg-logo="https://archive.org/services/img/The_Star_Packer" group-title="Domínio Público · Faroeste",The Star Packer (1934)
@@ -967,6 +979,8 @@ https://archive.org/download/TheWizardOfOz1925/LarrySemonsWizardOfOzsilent1925.m
 https://archive.org/download/TheWomanInGreen1945/TheWomanInGreen.mp4
 #EXTINF:-1 tvg-id="ia-The_Wonderful_Wizard_of_Oz" tvg-name="The Wonderful Wizard of Oz (1910)" tvg-logo="https://archive.org/services/img/The_Wonderful_Wizard_of_Oz" group-title="Domínio Público · Cinema mudo",The Wonderful Wizard of Oz (1910)
 https://archive.org/download/The_Wonderful_Wizard_of_Oz/WizardOfOz1910.mp4
+#EXTINF:-1 tvg-id="ia-WorldGoneMad" tvg-name="The World Gone Mad (1933)" tvg-logo="https://archive.org/services/img/WorldGoneMad" group-title="Domínio Público · Terror",The World Gone Mad (1933)
+https://archive.org/download/WorldGoneMad/WorldGoneMad.mp4
 #EXTINF:-1 tvg-id="ia-TheYesterdayMachine1963" tvg-name="The Yesterday Machine (1963)" tvg-logo="https://archive.org/services/img/TheYesterdayMachine1963" group-title="Domínio Público · Ficção científica",The Yesterday Machine (1963)
 https://archive.org/download/TheYesterdayMachine1963/TheYesterdayMachine1963.mp4
 #EXTINF:-1 tvg-id="ia-YoungLand" tvg-name="The Young Land (1959)" tvg-logo="https://archive.org/services/img/YoungLand" group-title="Domínio Público · Faroeste",The Young Land (1959)
@@ -991,6 +1005,8 @@ https://archive.org/download/Timetable1956/Timetable1956.mp4
 https://archive.org/download/TomAndJerryWotANight/WotANight.mp4
 #EXTINF:-1 tvg-id="ia-tombstone_canyon" tvg-name="Tombstone Canyon" tvg-logo="https://archive.org/services/img/tombstone_canyon" group-title="Domínio Público · Clássicos",Tombstone Canyon
 https://archive.org/download/tombstone_canyon/tombstone_canyon.mp4
+#EXTINF:-1 tvg-id="ia-Tonightandeverynight" tvg-name="Tonightandeverynight" tvg-logo="https://archive.org/services/img/Tonightandeverynight" group-title="Domínio Público · Clássicos",Tonightandeverynight
+https://archive.org/download/Tonightandeverynight/TonightAndEveryNight_TR_1945.mp4
 #EXTINF:-1 tvg-id="ia-Topper_Returns_41" tvg-name="Topper Returns (1941)" tvg-logo="https://archive.org/services/img/Topper_Returns_41" group-title="Domínio Público · Suspense e policial",Topper Returns (1941)
 https://archive.org/download/Topper_Returns_41/Topper_Returns_41.mp4
 #EXTINF:-1 tvg-id="ia-transatlantic_tunnel" tvg-name="Transatlantic Tunnel (1935)" tvg-logo="https://archive.org/services/img/transatlantic_tunnel" group-title="Domínio Público · Ficção científica",Transatlantic Tunnel (1935)
@@ -1033,6 +1049,8 @@ https://archive.org/download/WarOfTheWildcats-JohnWayne1943/JohnWayne-WarOfTheWi
 https://archive.org/download/water_rustlers/water_rustlers.mp4
 #EXTINF:-1 tvg-id="ia-waterfront" tvg-name="Waterfront (1944)" tvg-logo="https://archive.org/services/img/waterfront" group-title="Domínio Público · Guerra",Waterfront (1944)
 https://archive.org/download/waterfront/waterfront.mp4
+#EXTINF:-1 tvg-id="ia-We_Dive_at_Dawn_1943" tvg-name="We Dive at Dawn (1943)" tvg-logo="https://archive.org/services/img/We_Dive_at_Dawn_1943" group-title="Domínio Público · Guerra",We Dive at Dawn (1943)
+https://archive.org/download/We_Dive_at_Dawn_1943/We_Dive_at_Dawn.mp4
 #EXTINF:-1 tvg-id="ia-Werewolf_In_A_Girls_Dormitory" tvg-name="Werewolf in a Girls' Dormitory (1962)" tvg-logo="https://archive.org/services/img/Werewolf_In_A_Girls_Dormitory" group-title="Domínio Público · Terror",Werewolf in a Girls' Dormitory (1962)
 https://archive.org/download/Werewolf_In_A_Girls_Dormitory/Werewolf_In_A_Girls_Dormitory.mp4
 #EXTINF:-1 tvg-id="ia-werewolf_washington" tvg-name="Werewolf of Washington (1973)" tvg-logo="https://archive.org/services/img/werewolf_washington" group-title="Domínio Público · Terror",Werewolf of Washington (1973)
