@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-21",
  "titulos": [
+  {
+   "t": "Sita Sings the Blues (2008)",
+   "u": "https://archive.org/download/BBOSitaSingsTheBlues2008/BBO%20Sita%20Sings%20the%20Blues%202008.mp4",
+   "d": "2026-12-21",
+   "lista": "livres-1980.m3u8"
+  },
+  {
+   "t": "Irish Luck (1939)",
+   "u": "https://archive.org/download/irish_luck_ipod/irish_luck.mp4",
+   "d": "2026-12-21",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "The Bat (1959)",
+   "u": "https://archive.org/download/The_Bat_Vincent_Price/The_Bat.mp4",
+   "d": "2026-12-21",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
   {
    "t": "Wing It! (2023)",
    "u": "https://archive.org/download/wing_it/wing_it.ia.mp4",
@@ -38,12 +56,6 @@
    "lista": "filmes-dominio-publico.m3u8"
   },
   {
-   "t": "Arizona Kid - The (1939)",
-   "u": "https://archive.org/download/arizona_kid/arizona_kid.mp4",
-   "d": "2026-12-07",
-   "lista": "filmes-dominio-publico.m3u8"
-  },
-  {
    "t": "Club Paradise (1945)",
    "u": "https://archive.org/download/club_paradise/club_paradise.mp4",
    "d": "2026-12-07",
@@ -70,12 +82,6 @@
   {
    "t": "Private Buckaroo (1942)",
    "u": "https://archive.org/download/private_buckaroo_ipod/private_buckaroo.mp4",
-   "d": "2026-12-07",
-   "lista": "filmes-dominio-publico.m3u8"
-  },
-  {
-   "t": "Silver Spurs (1943)",
-   "u": "https://archive.org/download/silver_spurs/silver_spurs.mp4",
    "d": "2026-12-07",
    "lista": "filmes-dominio-publico.m3u8"
   },
@@ -124,12 +130,6 @@
   {
    "t": "Chico Viola não morreu (Román Barreto - 1955)",
    "u": "https://archive.org/download/ChicoViolaNoMorreuRomnBarreto1955/Chico%20Viola%20n%C3%A3o%20morreu%20%28Rom%C3%A1n%20Barreto%2C%201955%29.mp4",
-   "d": "2026-12-07",
-   "lista": "portugues.m3u8"
-  },
-  {
-   "t": "Sangue mineiro (Humberto Mauro - BRA - 1929)",
-   "u": "https://archive.org/download/sangue-mineiro-humberto-mauro-1929/Sangue%20mineiro%20%28Humberto%20Mauro%2C%201929%29.mp4",
    "d": "2026-12-07",
    "lista": "portugues.m3u8"
   },

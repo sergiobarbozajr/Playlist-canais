@@ -63,8 +63,6 @@ https://archive.org/download/Apache_Blood/Apache_Blood.mp4
 https://archive.org/download/ArchOfTriumph/ArchOfTriumphPresentedByMoviePowder.mp4
 #EXTINF:-1 tvg-id="ia-ArizonaDays" tvg-name="Arizona Days (1928)" tvg-logo="https://archive.org/services/img/ArizonaDays" group-title="Domínio Público · Faroeste",Arizona Days (1928)
 https://archive.org/download/ArizonaDays/arizonadays_512kb.mp4
-#EXTINF:-1 tvg-id="ia-arizona_kid" tvg-name="Arizona Kid - The (1939)" tvg-logo="https://archive.org/services/img/arizona_kid" group-title="Domínio Público · Faroeste",Arizona Kid - The (1939)
-https://archive.org/download/arizona_kid/arizona_kid.mp4
 #EXTINF:-1 tvg-id="ia-arizona_stage_coach" tvg-name="Arizona Stage Coach (1942)" tvg-logo="https://archive.org/services/img/arizona_stage_coach" group-title="Domínio Público · Faroeste",Arizona Stage Coach (1942)
 https://archive.org/download/arizona_stage_coach/arizona_stage_coach.mp4
 #EXTINF:-1 tvg-id="ia-SirArthurConanDoyleSpeaks_272" tvg-name="Arthur Conan Doyle (1927)" tvg-logo="https://archive.org/services/img/SirArthurConanDoyleSpeaks_272" group-title="Domínio Público · Clássicos",Arthur Conan Doyle (1927)
@@ -433,6 +431,8 @@ https://archive.org/download/Inner_Sanctum_movie/Inner_Sanctum.mp4
 https://archive.org/download/Intolerance/Intolerance_512kb.mp4
 #EXTINF:-1 tvg-id="ia-InvasionOfTheBeeGirls" tvg-name="Invasion of the Bee girls" tvg-logo="https://archive.org/services/img/InvasionOfTheBeeGirls" group-title="Domínio Público · Terror",Invasion of the Bee girls
 https://archive.org/download/InvasionOfTheBeeGirls/InvasionOfTheBeeGirls.mp4
+#EXTINF:-1 tvg-id="ia-irish_luck_ipod" tvg-name="Irish Luck (1939)" tvg-logo="https://archive.org/services/img/irish_luck_ipod" group-title="Domínio Público · Suspense e policial",Irish Luck (1939)
+https://archive.org/download/irish_luck_ipod/irish_luck.mp4
 #EXTINF:-1 tvg-id="ia-IronAngel" tvg-name="Iron Angel (1964)" tvg-logo="https://archive.org/services/img/IronAngel" group-title="Domínio Público · Guerra",Iron Angel (1964)
 https://archive.org/download/IronAngel/IronAngel.mp4
 #EXTINF:-1 tvg-id="ia-iron_mask_ipod" tvg-name="Iron Mask (1952)" tvg-logo="https://archive.org/services/img/iron_mask_ipod" group-title="Domínio Público · Ação e aventura",Iron Mask (1952)
@@ -703,8 +703,6 @@ https://archive.org/download/silent-santa-claus/Santa%20Claus.mp4
 https://archive.org/download/Santa_Fe_Trail_movie/Santa_Fe_Trail.mp4
 #EXTINF:-1 tvg-id="ia-ScarletStreet" tvg-name="Scarlet Street (1945)" tvg-logo="https://archive.org/services/img/ScarletStreet" group-title="Domínio Público · Suspense e policial",Scarlet Street (1945)
 https://archive.org/download/ScarletStreet/Scarlet_Street.mp4
-#EXTINF:-1 tvg-id="ia-second_chorus_1940" tvg-name="Second Chorus (1940)" tvg-logo="https://archive.org/services/img/second_chorus_1940" group-title="Domínio Público · Musical",Second Chorus (1940)
-https://archive.org/download/second_chorus_1940/second_chorus.mp4
 #EXTINF:-1 tvg-id="ia-Hitchcock_Secret_Agent" tvg-name="Secret Agent (1936)" tvg-logo="https://archive.org/services/img/Hitchcock_Secret_Agent" group-title="Domínio Público · Clássicos",Secret Agent (1936)
 https://archive.org/download/Hitchcock_Secret_Agent/Secret_Agent.mp4
 #EXTINF:-1 tvg-id="ia-seven_were_saved" tvg-name="Seven Were Saved (1947)" tvg-logo="https://archive.org/services/img/seven_were_saved" group-title="Domínio Público · Clássicos",Seven Were Saved (1947)
@@ -723,8 +721,6 @@ https://archive.org/download/shock/Shock.mp4
 https://archive.org/download/ShockerInternetDriveIn-Week18aNaschyDoubleFeature/week_18.mp4
 #EXTINF:-1 tvg-id="ia-SilentNightBloodyNight" tvg-name="Silent Night - Bloody Night (1974)" tvg-logo="https://archive.org/services/img/SilentNightBloodyNight" group-title="Domínio Público · Terror",Silent Night - Bloody Night (1974)
 https://archive.org/download/SilentNightBloodyNight/SilentNightBloodyNight.mp4
-#EXTINF:-1 tvg-id="ia-silver_spurs" tvg-name="Silver Spurs (1943)" tvg-logo="https://archive.org/services/img/silver_spurs" group-title="Domínio Público · Clássicos",Silver Spurs (1943)
-https://archive.org/download/silver_spurs/silver_spurs.mp4
 #EXTINF:-1 tvg-id="ia-the_silver_trail" tvg-name="Silver Trail - The (1937)" tvg-logo="https://archive.org/services/img/the_silver_trail" group-title="Domínio Público · Faroeste",Silver Trail - The (1937)
 https://archive.org/download/the_silver_trail/the_silver_trail.mp4
 #EXTINF:-1 tvg-id="ia-sing_a_song_of_six_pants" tvg-name="Sing A Song of Six Pants (1947)" tvg-logo="https://archive.org/services/img/sing_a_song_of_six_pants" group-title="Domínio Público · Comédia",Sing A Song of Six Pants (1947)
@@ -789,6 +785,8 @@ https://archive.org/download/TheArizonaRaiders/TheArizonaRaiders.mp4
 https://archive.org/download/The_Atomic_Man_1955/The_Atomic_Man_1955.mp4
 #EXTINF:-1 tvg-id="ia-the_bashful_bachelor" tvg-name="The Bashful Bachelor (1942)" tvg-logo="https://archive.org/services/img/the_bashful_bachelor" group-title="Domínio Público · Comédia",The Bashful Bachelor (1942)
 https://archive.org/download/the_bashful_bachelor/bashful_bachelor.mp4
+#EXTINF:-1 tvg-id="ia-The_Bat_Vincent_Price" tvg-name="The Bat (1959)" tvg-logo="https://archive.org/services/img/The_Bat_Vincent_Price" group-title="Domínio Público · Terror",The Bat (1959)
+https://archive.org/download/The_Bat_Vincent_Price/The_Bat.mp4
 #EXTINF:-1 tvg-id="ia-TheBeachGirlsAndTheMonster" tvg-name="The Beach Girls and the Monster (1965)" tvg-logo="https://archive.org/services/img/TheBeachGirlsAndTheMonster" group-title="Domínio Público · Terror",The Beach Girls and the Monster (1965)
 https://archive.org/download/TheBeachGirlsAndTheMonster/TheBeachGirlsAndTheMonster.mp4
 #EXTINF:-1 tvg-id="ia-The_Big_Combo_1955" tvg-name="The Big Combo (1955)" tvg-logo="https://archive.org/services/img/The_Big_Combo_1955" group-title="Domínio Público · Clássicos",The Big Combo (1955)
