@@ -21,8 +21,6 @@ https://archive.org/download/A_Man_Betrayed_movie/Man_Betrayed.mp4
 https://archive.org/download/ANightintheShow/A_Night_in_the_Show_512kb.mp4
 #EXTINF:-1 tvg-id="ia-AStarIsBorn" tvg-name="A Star Is Born (1937)" tvg-logo="https://archive.org/services/img/AStarIsBorn" group-title="Domínio Público · Drama e romance",A Star Is Born (1937)
 https://archive.org/download/AStarIsBorn/AStarIsBorn.mp4
-#EXTINF:-1 tvg-id="ia-A_Study_In_Scarlet" tvg-name="A Study In Scarlet (1933)" tvg-logo="https://archive.org/services/img/A_Study_In_Scarlet" group-title="Domínio Público · Suspense e policial",A Study In Scarlet (1933)
-https://archive.org/download/A_Study_In_Scarlet/A_Study_In_Scarlet.mp4
 #EXTINF:-1 tvg-id="ia-abe_lincoln_of_the_4th_ave" tvg-name="Abe Lincoln of the Ninth Avenue (1939)" tvg-logo="https://archive.org/services/img/abe_lincoln_of_the_4th_ave" group-title="Domínio Público · Suspense e policial",Abe Lincoln of the Ninth Avenue (1939)
 https://archive.org/download/abe_lincoln_of_the_4th_ave/abe_lincoln_of_the_4th_ave.mp4
 #EXTINF:-1 tvg-id="ia-AbileneTown" tvg-name="Abilene Town (1946)" tvg-logo="https://archive.org/services/img/AbileneTown" group-title="Domínio Público · Faroeste",Abilene Town (1946)
@@ -39,8 +37,6 @@ https://archive.org/download/affairs_of_cappy_ricks_ipod/affairs_of_cappy_ricks.
 https://archive.org/download/AfricaScreams/Africa_Screams.mp4
 #EXTINF:-1 tvg-id="ia-africa_speaks" tvg-name="Africa Speaks (1930)" tvg-logo="https://archive.org/services/img/africa_speaks" group-title="Domínio Público · Ação e aventura",Africa Speaks (1930)
 https://archive.org/download/africa_speaks/africa_speaks.mp4
-#EXTINF:-1 tvg-id="ia-airborne" tvg-name="Airborne (1962)" tvg-logo="https://archive.org/services/img/airborne" group-title="Domínio Público · Clássicos",Airborne (1962)
-https://archive.org/download/airborne/airborne.mp4
 #EXTINF:-1 tvg-id="ia-Algiers_" tvg-name="Algiers (1938)" tvg-logo="https://archive.org/services/img/Algiers_" group-title="Domínio Público · Suspense e policial",Algiers (1938)
 https://archive.org/download/Algiers_/Algiers.mp4
 #EXTINF:-1 tvg-id="ia-alias_john_law" tvg-name="Alias John Law (1935)" tvg-logo="https://archive.org/services/img/alias_john_law" group-title="Domínio Público · Faroeste",Alias John Law (1935)
@@ -253,6 +249,8 @@ https://archive.org/download/CreatureFromTheHauntedSea/CreatureFromTheHauntedSea
 https://archive.org/download/CurseOfTheSwampCreature1966_742/CurseOfTheSwampCreature1966.mp4
 #EXTINF:-1 tvg-id="ia-Cyrano_DeBergerac" tvg-name="Cyrano De Bergerac (1950)" tvg-logo="https://archive.org/services/img/Cyrano_DeBergerac" group-title="Domínio Público · Drama e romance",Cyrano De Bergerac (1950)
 https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4
+#EXTINF:-1 tvg-id="ia-doa_1949" tvg-name="D.O.A (1949)" tvg-logo="https://archive.org/services/img/doa_1949" group-title="Domínio Público · Suspense e policial",D.O.A (1949)
+https://archive.org/download/doa_1949/doa_1949.mp4
 #EXTINF:-1 tvg-id="ia-danger_ahead" tvg-name="Danger Ahead (1935)" tvg-logo="https://archive.org/services/img/danger_ahead" group-title="Domínio Público · Suspense e policial",Danger Ahead (1935)
 https://archive.org/download/danger_ahead/danger_ahead.mp4
 #EXTINF:-1 tvg-id="ia-danger_flight" tvg-name="Danger Flight (1939)" tvg-logo="https://archive.org/services/img/danger_flight" group-title="Domínio Público · Ação e aventura",Danger Flight (1939)
@@ -487,6 +485,8 @@ https://archive.org/download/lastmanonearth-1964/lastmanonearth-1964.mp4
 https://archive.org/download/last_of_the_mohicans_1920/last_of_the_mohicans_silent.mp4
 #EXTINF:-1 tvg-id="ia-last_time_i_saw_paris" tvg-name="Last Time I Saw Paris - The (1954)" tvg-logo="https://archive.org/services/img/last_time_i_saw_paris" group-title="Domínio Público · Drama e romance",Last Time I Saw Paris - The (1954)
 https://archive.org/download/last_time_i_saw_paris/last_time_i_saw_paris.mp4
+#EXTINF:-1 tvg-id="ia-last_woman_on_earth1960" tvg-name="Last Woman On Earth (1960)" tvg-logo="https://archive.org/services/img/last_woman_on_earth1960" group-title="Domínio Público · Ficção científica",Last Woman On Earth (1960)
+https://archive.org/download/last_woman_on_earth1960/last_woman_on_earth1960.mp4
 #EXTINF:-1 tvg-id="ia-Law_of_the_Lash_film" tvg-name="Law of the Lash (1947)" tvg-logo="https://archive.org/services/img/Law_of_the_Lash_film" group-title="Domínio Público · Faroeste",Law of the Lash (1947)
 https://archive.org/download/Law_of_the_Lash_film/Law_of_the_Lash_1947.mp4
 #EXTINF:-1 tvg-id="ia-law_of_the_rio_grande" tvg-name="Law of the Rio Grande" tvg-logo="https://archive.org/services/img/law_of_the_rio_grande" group-title="Domínio Público · Clássicos",Law of the Rio Grande
@@ -601,8 +601,6 @@ https://archive.org/download/OperationIVY1952/OperationIVY1952.mp4
 https://archive.org/download/outlaws_of_boulder_pass/outlaws_of_boulder_pass.mp4
 #EXTINF:-1 tvg-id="ia-panorama_ephemera2004" tvg-name="Panorama Ephemera (2004)" tvg-logo="https://archive.org/services/img/panorama_ephemera2004" group-title="Domínio Público · Clássicos",Panorama Ephemera (2004)
 https://archive.org/download/panorama_ephemera2004/panorama_ephemera.mp4
-#EXTINF:-1 tvg-id="ia-panthers_claw" tvg-name="Panther's Claw - The (1942)" tvg-logo="https://archive.org/services/img/panthers_claw" group-title="Domínio Público · Clássicos",Panther's Claw - The (1942)
-https://archive.org/download/panthers_claw/panthers_claw.mp4
 #EXTINF:-1 tvg-id="ia-ParadiseCanyon" tvg-name="Paradise Canyon (1935)" tvg-logo="https://archive.org/services/img/ParadiseCanyon" group-title="Domínio Público · Suspense e policial",Paradise Canyon (1935)
 https://archive.org/download/ParadiseCanyon/ParadiseCanyon.mp4
 #EXTINF:-1 tvg-id="ia-paradise_express" tvg-name="Paradise Express (1937)" tvg-logo="https://archive.org/services/img/paradise_express" group-title="Domínio Público · Clássicos",Paradise Express (1937)
@@ -737,6 +735,8 @@ https://archive.org/download/slave_in_bondage/slaves_in_bondage.mp4
 https://archive.org/download/sos_your_aunt_emma_1942/sos_your_aunt_emma.mp4
 #EXTINF:-1 tvg-id="ia-south_of_santa_fe" tvg-name="South of Santa Fe (1942)" tvg-logo="https://archive.org/services/img/south_of_santa_fe" group-title="Domínio Público · Clássicos",South of Santa Fe (1942)
 https://archive.org/download/south_of_santa_fe/south_of_santa_fe.mp4
+#EXTINF:-1 tvg-id="ia-SPIDERBABY1964_0" tvg-name="SPIDER BABY 1964" tvg-logo="https://archive.org/services/img/SPIDERBABY1964_0" group-title="Domínio Público · Clássicos",SPIDER BABY 1964
+https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4
 #EXTINF:-1 tvg-id="ia-StarOdysseyitalianStarWars1979" tvg-name="Star Odyssey (Italian Star Wars) 1979" tvg-logo="https://archive.org/services/img/StarOdysseyitalianStarWars1979" group-title="Domínio Público · Ficção científica",Star Odyssey (Italian Star Wars) 1979
 https://archive.org/download/StarOdysseyitalianStarWars1979/STAR_ODYSSEY_1979-desktop.mp4
 #EXTINF:-1 tvg-id="ia-StarWreckInThePirkining" tvg-name="Star Wreck: In the Pirkining (2005)" tvg-logo="https://archive.org/services/img/StarWreckInThePirkining" group-title="Domínio Público · Ficção científica",Star Wreck: In the Pirkining (2005)

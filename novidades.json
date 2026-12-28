@@ -1,11 +1,83 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-28",
  "titulos": [
   {
    "t": "Sita Sings the Blues (2008)",
-   "u": "https://archive.org/download/BBOSitaSingsTheBlues2008/BBO%20Sita%20Sings%20the%20Blues%202008.mp4",
-   "d": "2026-12-21",
+   "u": "https://archive.org/download/Sita_Sings_the_Blues/SITA_SINGS_MOVIE_ONLY.mp4",
+   "d": "2026-12-28",
    "lista": "livres-1980.m3u8"
+  },
+  {
+   "t": "Nasty Old People (2009)",
+   "u": "https://archive.org/download/VisionOntv-NastyOldPeopleFeatureFilm625-3/VisionOntv-NastyOldPeopleFeatureFilm625_512kb.mp4",
+   "d": "2026-12-28",
+   "lista": "livres-1980.m3u8"
+  },
+  {
+   "t": "D.O.A (1949)",
+   "u": "https://archive.org/download/doa_1949/doa_1949.mp4",
+   "d": "2026-12-28",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "Last Woman On Earth (1960)",
+   "u": "https://archive.org/download/last_woman_on_earth1960/last_woman_on_earth1960.mp4",
+   "d": "2026-12-28",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "SPIDER BABY 1964",
+   "u": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4",
+   "d": "2026-12-28",
+   "lista": "filmes-dominio-publico.m3u8"
+  },
+  {
+   "t": "The Lightning Warrior",
+   "u": "",
+   "d": "2026-12-28",
+   "lista": "series-dominio-publico.m3u8"
+  },
+  {
+   "t": "1913 - Os Óculos do Vovô",
+   "u": "https://archive.org/download/1913-os-oculos-do-vovo/1913%20-%20Os%20%C3%93culos%20do%20Vov%C3%B4.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "CINE JORNAL BRASILEIRO. V.3 - N.050 (1944)",
+   "u": "https://archive.org/download/cine-jornal-brasileiro.-v.-3-n.-050/CINE%20JORNAL%20BRASILEIRO.%20V.3%2C%20N.050.ia.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Frei Luís Sousa (1950)",
+   "u": "https://archive.org/download/1950-frei-luis-sousa/1950%20Cinema%20Portugu%C3%AAs%20Frei%20Lu%C3%ADs%20Sousa_480p.ia.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Meu destino é pecar (Manuel Peluffo - 1952)",
+   "u": "https://archive.org/download/meudestinoepecarmanuelpeluffo1952/Meu%20destino%20%C3%A9%20pecar%20%28Manuel%20Peluffo%2C%201952%29.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Poder da Fé - O (Alexandre Wulfes - 1955)",
+   "u": "https://archive.org/download/poderdafeoalexandrewulfes1955/Poder%20da%20f%C3%A9%2C%20O%20%28Alexandre%20Wulfes%2C%201955%29.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Sangue mineiro (Humberto Mauro - BRA - 1929)",
+   "u": "https://archive.org/download/sangue-mineiro-humberto-mauro-1929/Sangue%20mineiro%20%28Humberto%20Mauro%2C%201929%29.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
+  },
+  {
+   "t": "Tambaú (Ozualdo Candeias - BRA - 1955)",
+   "u": "https://archive.org/download/tambau-ozualdo-candeias-1955/Tamba%C3%BA%20%28Ozualdo%20Candeias%2C%201955%29.mp4",
+   "d": "2026-12-28",
+   "lista": "portugues.m3u8"
   },
   {
    "t": "Irish Luck (1939)",
@@ -149,42 +221,6 @@
    "t": "Fatos históricos do Tiro de Guerra 19 Rio Branco (Annibal Requião - BRA - 1910 1912)",
    "u": "https://archive.org/download/fatos-historicos-do-tiro-de-guerra-19-rio-branco-annibal-requiao-bra-1910-1912/Fatos%20hist%C3%B3ricos%20do%20Tiro%20de%20Guerra%2019%20Rio%20Branco%20%28Annibal%20Requi%C3%A3o%2C%20BRA%2C%201910-1912%29.ia.mp4",
    "d": "2026-12-07",
-   "lista": "portugues.m3u8"
-  },
-  {
-   "t": "Daniel Boone (1936)",
-   "u": "https://archive.org/download/DanielBoone1936/DanielBoone1936.mp4",
-   "d": "2026-11-23",
-   "lista": "filmes-dominio-publico.m3u8"
-  },
-  {
-   "t": "Jack and the Beanstalk (1952)",
-   "u": "https://archive.org/download/cco_jackandthebeanstalk/ccoPublicDomainJack_and_the_Beanstalk.mp4",
-   "d": "2026-11-23",
-   "lista": "filmes-dominio-publico.m3u8"
-  },
-  {
-   "t": "Pot o' Gold (1941)",
-   "u": "https://archive.org/download/pot_o_gold/pot_o_gold.mp4",
-   "d": "2026-11-23",
-   "lista": "filmes-dominio-publico.m3u8"
-  },
-  {
-   "t": "Filha do advogado - A (Jota Soares - 1926)",
-   "u": "https://archive.org/download/FilhaDoAdvogadoA/Filha%20do%20advogado%2C%20A.mp4",
-   "d": "2026-11-23",
-   "lista": "portugues.m3u8"
-  },
-  {
-   "t": "Terra é sempre terra (Filme -1951)",
-   "u": "https://archive.org/download/terra-e-sempre-terra-1951/Terra%20%C3%A9%20sempre%20terra%20-%201951.ia.mp4",
-   "d": "2026-11-23",
-   "lista": "portugues.m3u8"
-  },
-  {
-   "t": "Um caçula do barulho (Riccardo Freda - 1949)",
-   "u": "https://archive.org/download/UmCaulaDoBarulhoRiccardoFreda1949/Um%20ca%C3%A7ula%20do%20barulho%20%28Riccardo%20Freda%2C%201949%29.mp4",
-   "d": "2026-11-23",
    "lista": "portugues.m3u8"
   }
  ]
